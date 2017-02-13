@@ -1,13 +1,13 @@
 Welcome to the Android-NDKExample wiki!
 
-If you are an Android Developer and loves C/C++, Working with C/C++ is easy, first of all we need to install the next packages to configure the NDK support:
+If you are an Android Developer and loves C/C++, Working with C/C++ is pretty easy, first of all we need to install the next packages required to configure the NDK support:
 
 
 ![](https://i.stack.imgur.com/6v6XG.png)
 
 
 
-When this packages are allready installed go to your local.properties and add the path to the NDK :+1: 
+When this packages are already installed go to your local.properties and add the path to the NDK :+1: 
 
 > sdk.dir=C\:\\Users\\jorgesys\\AppData\\Local\\Android\\Sdk
 > ndk.dir=C\:\\Users\\jorgesys\\AppData\\Local\\Android\\Sdk\\ndk-bundle
