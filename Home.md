@@ -21,43 +21,29 @@ In your proyect you can start by creating the file for your native library:
 
 Then you can call the library at the start of your application:
 
-  `  static {`
-        `System.loadLibrary("native-lib");`
-    `}`
+  ` static {
+        System.loadLibrary("native-lib");
+   }`
 
-and make a registration of a method implemented by the library.
-`   public native String stringFromJNI();`
+and make a registration of a method implemented by the library:
+
+`public native String stringFromJNI();`
 
 
 Example:
 
-`public class MainActivity extends AppCompatActivity {`
+`public class MainActivity extends AppCompatActivity {
 
-    `@Override`
-    `protected void onCreate(Bundle savedInstanceState) {`
-        `super.onCreate(savedInstanceState);`
-        `setContentView(R.layout.activity_main);`
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+   
+    public native String stringFromJNI();
+    public native String stringCopyright();
+    
+    static {
+        System.loadLibrary("native-lib");
+    }
+}`
 
-     `/**`
-     `* A native method that is implemented by the 'native-lib' native library,`
-     `* which is packaged with this application.`
-     `*/`
-    `public native String stringFromJNI();`
-    `public native String stringCopyright();`
-    `// Used to load the 'native-lib' library on application startup.`
-    `static {`
-        `System.loadLibrary("native-lib");`
-    `}`
-`}`
-
-
-    `/**`
-     `* A native method that is implemented by the 'native-lib' native library,`
-     `* which is packaged with this application.`
-     `*/`
-    `public native String stringFromJNI();`
-    `public native String stringCopyright();`
-    `// Used to load the 'native-lib' library on application startup.`
-    `static {`
-        `System.loadLibrary("native-lib");`
-    `}`
